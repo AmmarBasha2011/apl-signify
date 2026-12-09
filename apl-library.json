@@ -1,20 +1,20 @@
 {
-  "name": "signify",
-  "package": "signify",
-  "version": "1.0.0",
-  "title": "مكتبة signify — مكتبة signify للغة APL للغة APL",
-  "description": "مكتبة signify للغة APL. كلمات عربية للغة APL تلف حزمة signify.",
-  "entry": "signify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "signify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "signify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-signify"
+ "name": "signify",
+ "package": "signify",
+ "version": "1.0.0",
+ "title": "مكتبة signify للغة APL",
+ "description": "مكتبة signify للغة APL. كلمات عربية للغة APL تلف حزمة signify.",
+ "entry": "signify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "signify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "signify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-signify"
 }
