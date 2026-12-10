@@ -3,7 +3,7 @@
  "package": "signify",
  "version": "1.0.0",
  "title": "مكتبة signify للغة APL",
- "description": "مكتبة signify للغة APL. كلمات عربية للغة APL تلف حزمة signify.",
+ "description": "توليد توقيعات ملفات ويندوز والتحقق منها بأسماء عربية: الشهادات.",
  "entry": "signify_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
